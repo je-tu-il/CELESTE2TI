@@ -1,0 +1,2 @@
+# Dépendances pour CEleste — Celeste Classic sur TI-84 Plus CE
+Pillow
