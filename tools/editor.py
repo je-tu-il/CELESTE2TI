@@ -46,7 +46,7 @@ class LevelEditor:
     def __init__(self, root):
         print("DEBUG: Editor v1.3 Launched - Clean structure")
         self.root = root
-        self.root.title("Celeste TI Level Editor")
+        self.root.title("Celeste TI · Éditeur de niveaux")
         self.root.geometry("1200x800")
         
         # Style
@@ -118,33 +118,33 @@ class LevelEditor:
         self.toolbar = tk.Frame(self.root, bg="#3c3f41", height=40)
         self.toolbar.pack(side="top", fill="x")
         
-        btn_open = ttk.Button(self.toolbar, text="📂 Open", command=self.open_file)
+        btn_open = ttk.Button(self.toolbar, text="Ouvrir", command=self.open_file)
         btn_open.pack(side="left", padx=5, pady=5)
         
-        btn_save = ttk.Button(self.toolbar, text="floppy_disk Save", command=self.save_file)
+        btn_save = ttk.Button(self.toolbar, text="Enregistrer", command=self.save_file)
         btn_save.pack(side="left", padx=5, pady=5)
         
         ttk.Separator(self.toolbar, orient="vertical").pack(side="left", padx=5, fill="y")
         
-        btn_undo = ttk.Button(self.toolbar, text="⬅ Undo", command=self.undo)
+        btn_undo = ttk.Button(self.toolbar, text="Annuler", command=self.undo)
         btn_undo.pack(side="left", padx=5, pady=5)
         
         ttk.Separator(self.toolbar, orient="vertical").pack(side="left", padx=5, fill="y")
         
-        btn_zoom_in = ttk.Button(self.toolbar, text="🔍+ Zoom In", command=self.zoom_in)
+        btn_zoom_in = ttk.Button(self.toolbar, text="Zoom +", command=self.zoom_in)
         btn_zoom_in.pack(side="left", padx=5, pady=5)
         
         ttk.Separator(self.toolbar, orient="vertical").pack(side="left", padx=5, fill="y")
         
-        btn_zoom_in = ttk.Button(self.toolbar, text="🔍+ Zoom In", command=self.zoom_in)
+        btn_zoom_in = ttk.Button(self.toolbar, text="Zoom +", command=self.zoom_in)
         btn_zoom_in.pack(side="left", padx=5, pady=5)
         
-        btn_zoom_out = ttk.Button(self.toolbar, text="🔍- Zoom Out", command=self.zoom_out)
+        btn_zoom_out = ttk.Button(self.toolbar, text="Zoom −", command=self.zoom_out)
         btn_zoom_out.pack(side="left", padx=5, pady=5)
 
         ttk.Separator(self.toolbar, orient="vertical").pack(side="left", padx=5, fill="y")
         
-        btn_reset = ttk.Button(self.toolbar, text="↺ Reset Room", command=self.reset_current_room)
+        btn_reset = ttk.Button(self.toolbar, text="Réinitialiser la salle", command=self.reset_current_room)
         btn_reset.pack(side="left", padx=5, pady=5)
         self.sidebar = tk.Frame(self.root, width=250, bg="#f0f0f0")
         self.sidebar.pack(side="right", fill="y", expand=False)
@@ -185,7 +185,7 @@ class LevelEditor:
         self.canvas.bind("<Button-5>", lambda e: self.on_mouse_wheel(e, -1))
 
         # Palette Area
-        tk.Label(self.sidebar, text="Tile Palette", font=("Arial", 12, "bold")).pack(pady=5)
+        tk.Label(self.sidebar, text="Palette de tuiles", font=("Arial", 12, "bold")).pack(pady=5)
         
         self.palette_canvas = tk.Canvas(self.sidebar, bg="white")
         self.palette_scrollbar = tk.Scrollbar(self.sidebar, orient="vertical", command=self.palette_canvas.yview)
